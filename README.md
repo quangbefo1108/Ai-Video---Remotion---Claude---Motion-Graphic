@@ -1,61 +1,54 @@
-# AI Video — Remotion Motion Graphic
+# Remotion video
 
-A production-ready [Remotion](https://remotion.dev) project for building
-AI-generated motion graphics videos with **React** and **TypeScript**.
+<p align="center">
+  <a href="https://github.com/remotion-dev/logo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
+      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
+    </picture>
+  </a>
+</p>
 
-> No animations have been created yet. The project ships with a single empty
-> `Blank` composition as a starting point.
+Welcome to your Remotion project!
 
-## Requirements
+## Commands
 
-- [Node.js](https://nodejs.org) 18 or newer
-- npm (ships with Node.js)
+**Install Dependencies**
 
-## Getting started
-
-Install dependencies:
-
-```bash
-npm install
+```console
+npm i
 ```
 
-Open the Remotion Studio to preview compositions:
+**Start Preview**
 
-```bash
+```console
 npm run dev
 ```
 
-## npm scripts
+**Render video**
 
-| Script              | Description                                                  |
-| ------------------- | ------------------------------------------------------------ |
-| `npm run dev`       | Start the Remotion Studio (alias: `npm run studio`).         |
-| `npm run build`     | Bundle the project for production rendering.                 |
-| `npm run render`    | Render a composition to a video file.                        |
-| `npm run lint`      | Type-check the project with `tsc` (alias: `npm run typecheck`). |
-| `npm run upgrade`   | Upgrade Remotion to the latest version.                      |
-
-## Rendering
-
-Render the `Blank` composition to an MP4:
-
-```bash
-npm run render -- Blank out/video.mp4
+```console
+npx remotion render
 ```
 
-## Project structure
+**Upgrade Remotion**
 
-```
-.
-├── remotion.config.ts   # Remotion CLI / rendering configuration
-├── src
-│   ├── index.ts         # Entry point — registers the root
-│   ├── Root.tsx         # Registers all compositions
-│   └── Blank.tsx        # Empty placeholder composition
-└── tsconfig.json
+```console
+npx remotion upgrade
 ```
 
-## Learn more
+## Docs
 
-- [Remotion documentation](https://remotion.dev/docs)
-- [Remotion fundamentals](https://remotion.dev/docs/the-fundamentals)
+Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+
+## Help
+
+We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
+
+## Issues
+
+Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
+
+## License
+
+Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
